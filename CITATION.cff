@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ErrorProfiler"
+version: "1.0.0"
+date-released: 2025-07-04
+authors:
+  - family-names: Lam
+    given-names: Joseph
+    orcid: "https://orcid.org/0000-0003-1888-4660" 
+repository-code: "https://github.com/Jo-Lam/ErrorProfiler"
+license: "MIT"
+keywords:
+  - data quality
+  - string error profiling
+  - record linkage
+  - synthetic data
+abstract: "ErrorProfiler is a Python toolkit for extracting, analyzing, and generating string error profiles for applications in record linkage and data quality research. It supports granular error analysis, synthetic corruption, and outputs error distributions by group."
