@@ -1,3 +1,4 @@
-pandas>=1.0.0
-numpy>=1.18.0
+pandas>=1.5
+numpy>=1.21
 faker>=19.6.2
+jellyfish>=1.0
